@@ -2,8 +2,6 @@
 
 FridgeFuse helps students plan meals using the food they have, their budget, and available cooking equipment.
 
-[Open FridgeFuse](https://fridgefuse.vercel.app/)
-
 ![FridgeFuse chat and pantry](docs/images/fridgefuse.png)
 
 ## How it works
